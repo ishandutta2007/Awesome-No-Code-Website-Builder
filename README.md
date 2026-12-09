@@ -95,6 +95,7 @@ Explore the best open-source visual page builders, visual CMS frameworks, and se
 - ⚡ **[PixeBuilder](https://wp-packages.org/packages/wp-plugin/pixebuilder)** — Free in-place visual drag-and-drop page builder plugin for WordPress focused on sub-second rendering speeds.
 - 🌐 **[Nitropage](https://www.npmjs.com/package/create-nitropage)** — Self-hostable SolidJS visual builder with Hot Module Replacement (HMR) designed for lightweight landing pages.
 - 🛍️ **[Autonnel](https://buildhop.io/discover/autonnel)** — AI-native funnel builder for e-commerce (Apache-2.0); visually crafts dynamic landing, checkout, and upsell funnels connected to open or custom checkouts.
+- 🎨 **[Alpha WeBuilder](https://alpha.webuilder.me)** — Free drag-and-drop website builder with a growing library of real, downloadable source-code templates across every industry — no paywall, no vendor lock-in.
 
 ---
 
